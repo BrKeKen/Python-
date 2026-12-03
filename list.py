@@ -20,7 +20,7 @@ for robot in range (1,11):
            print(robot,"step has been taken")
            continue    """
 
-emergency= []
+""" emergency= []
 for i in range(2):
     stop=int(input("Enter the step for emergency stop: "))
     emergency.append(stop)
@@ -31,3 +31,13 @@ for i in range(11):
         break
     else: 
         print(num,"step has been taken")
+ 
+"""
+
+""" a=[4, 2, 4, 1, 2, 4]
+print(set(a)) """
+
+dict ={"publisher": "Harry Potter", "author": "J.K. Rowling", "year": 1997}
+dict["year"] = 1998
+dict["publisher"] = "Bloomsbury"
+print(dict)
