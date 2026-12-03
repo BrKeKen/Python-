@@ -1,0 +1,33 @@
+""" students = ["ishan", "sushant", "prem", "saron", "bibash"]
+print(students)
+students.insert(1,"diwash")
+students[2] = "sabin"
+print(students)
+students.remove("saron")
+students.pop(0)
+print(students) """
+""" 
+i = int(input("Enter the step for emergency stop: "))
+j=int(input("Enter the other emergency stop: "))
+stops=[i]
+stops.append(j)
+for robot in range (1,11):
+       num=int(input("Enter the number of steps for the robot: "))
+       if stops[0] == num or stops[1] == num:
+           print("Emergency stop activated")
+           break       
+       else:
+           print(robot,"step has been taken")
+           continue    """
+
+emergency= []
+for i in range(2):
+    stop=int(input("Enter the step for emergency stop: "))
+    emergency.append(stop)
+for i in range(11):
+    num=int(input("Enter the number of steps for the robot: "))
+    if num in emergency:
+        print("Emergency stop activated")
+        break
+    else: 
+        print(num,"step has been taken")

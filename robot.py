@@ -9,7 +9,8 @@
  """
 i = int(input("Enter the step for emergency stop: "))
 for robot in range (1,11):
-       if i == robot:
+       num=int(input("Enter the number of steps for the robot: "))
+       if i == num:
            print("Emergency stop activated")
            break       
        else:
