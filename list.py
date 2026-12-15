@@ -36,8 +36,23 @@ for i in range(11):
 
 """ a=[4, 2, 4, 1, 2, 4]
 print(set(a)) """
-
+""" 
 dict ={"publisher": "Harry Potter", "author": "J.K. Rowling", "year": 1997}
 dict["year"] = 1998
 dict["publisher"] = "Bloomsbury"
-print(dict)
+print(dict) """
+
+""" 
+scores = [88,45,72,95,60,38,81]
+pass_count=0
+fail_count=0
+for i in scores:
+    if i >=50:
+        print(i,"is a pass")
+        pass_count += 1
+    else:
+        print(i,"is a fail")
+        fail_count +=1
+
+print("Number of students who passed:", pass_count)
+print("Number of students who failed:", fail_count) """
