@@ -17,7 +17,7 @@ print("name", dictionary.get("name"))
 print("caste", dictionary.get("caste"))
 
 print("age", dictionary.get("age")) """
-dictionary = [{"name": "Kalu","attempt": 10,"status":"active"},
+""" dictionary = [{"name": "Kalu","attempt": 10,"status":"active"},
               {"name": "Raju","attempt": 50,"status":"active"},
               {"name": "Sita","attempt": 150,"status":"active"},
               {"name": "Diwash","attempt": 200,"status":"active"}]
@@ -27,4 +27,5 @@ for count in dictionary:
         count["status"]="blocked"
     else:
         print(count["name"],"has no suspicious attempts")
-print(dictionary)  
+print(dictionary)   """
+    
