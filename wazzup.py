@@ -39,10 +39,16 @@ print(add_withoutarg_with_return())
 
  """
 
-def odd_even():
-    num= int(input("Enter a number:"))
-    if num%2==0:
-        print(num,"is even")
-    else:
-        print(num,"is odd")
-odd_even()
+""" def odd_even():
+    for i in range(5):
+        num = int(input("Enter a number:"))
+        if num%2==0:
+                print(num,"is even")
+        else:
+                print(num,"is odd")
+odd_even() """
+
+""" def display():
+    x = 10
+    print(x)
+display()"""
